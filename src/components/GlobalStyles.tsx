@@ -58,6 +58,16 @@ export default function GlobalStyles() {
         opacity: 0;
         transform: scale(1.04);
       }
+
+      /* Slow diagonal drift for the batik "parang" motif background —
+         subtle, never distracting, just enough to feel alive. */
+      @keyframes batikDrift {
+        0%   { transform: translate(0px, 0px); }
+        100% { transform: translate(-56px, -56px); }
+      }
+      .animate-batik {
+        animation: batikDrift 14s linear infinite;
+      }
     `}</style>
   );
 }

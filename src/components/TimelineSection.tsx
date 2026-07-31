@@ -1,3 +1,4 @@
+import BatikPatternBackground from './BatikPatternBackground';
 import type { Locale } from '../types';
 
 interface Props {
@@ -6,8 +7,9 @@ interface Props {
 
 export default function TimelineSection({ t }: Props) {
   return (
-    <section id="timeline" className="py-28 bg-[#EFECE6]/70 dark:bg-[#181715]/70 border-b border-stone-300/70 dark:border-stone-800">
-      <div className="max-w-5xl mx-auto px-6 md:px-12">
+    <section id="timeline" className="relative py-28 bg-[#EFECE6]/70 dark:bg-[#181715]/70 border-b border-stone-300/70 dark:border-stone-800 overflow-hidden">
+      <BatikPatternBackground />
+      <div className="relative z-10 max-w-5xl mx-auto px-6 md:px-12">
 
         <div className="text-center max-w-2xl mx-auto mb-20 space-y-3">
           <span className="text-xs font-bold text-[#C2593F] dark:text-amber-400 uppercase tracking-widest block">{t.timeline.tag}</span>

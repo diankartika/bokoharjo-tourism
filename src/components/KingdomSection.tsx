@@ -1,5 +1,5 @@
 import { Scroll } from 'lucide-react';
-import PhotoCredit from './PhotoCredit';
+import HistoricalGeographicAtlas from './HistoricalGeographicAtlas';
 import type { Locale } from '../types';
 
 interface Props {
@@ -37,23 +37,7 @@ export default function KingdomSection({ t }: Props) {
         </div>
 
         <div className="lg:col-span-5 relative">
-          <div className="relative rounded-3xl overflow-hidden border-8 border-white dark:border-stone-900 shadow-2xl bg-stone-200 dark:bg-stone-800 group">
-            <img
-              src="https://images.unsplash.com/photo-1596402184320-417e7178b2cd?q=80&w=1000&auto=format&fit=crop"
-              alt="Ancient Mataram Stone Wall"
-              className="w-full h-[500px] object-cover group-hover:scale-105 transition-transform duration-700"
-            />
-            <PhotoCredit credit="Foto: Unsplash (ganti dengan sumber asli)" />
-            <div className="p-4 bg-white dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 text-xs text-stone-600 dark:text-stone-400 italic">
-              Sisa dinding batu vulkanik dan fondasi punden berundak di perbukitan Bokoharjo.
-            </div>
-          </div>
-
-          <div className="hidden sm:flex absolute -bottom-6 -left-6 bg-[#1E3A2B] text-amber-100 p-6 rounded-2xl shadow-xl max-w-xs flex-col space-y-1 border border-emerald-900">
-            <span className="text-[10px] uppercase font-bold text-amber-300 tracking-widest">Lembah Mataram</span>
-            <span className="font-serif-heritage text-lg font-bold">Wangsa Sanjaya & Syailendra</span>
-            <span className="text-xs text-stone-300">Harmonisasi Tradisi Siwa-Buddha (750 - 929 M)</span>
-          </div>
+          <HistoricalGeographicAtlas t={t} />
         </div>
 
       </div>

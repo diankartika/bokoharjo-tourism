@@ -120,6 +120,29 @@ export interface Locale {
     hint: string;
     downloadLabel: string;
   };
+  atlas: {
+    title: string;
+    period: string;
+    river: string;
+    hills: string;
+    hillsSub: string;
+    valley: string;
+    valleySub: string;
+    boundary: string;
+    legendRiver: string;
+    legendHills: string;
+    legendTemples: string;
+    note: string;
+    badgeTitle: string;
+    badgeDynasty: string;
+    badgeDesc: string;
+    prambananName: string;
+    prambananMeta: string;
+    ratuBokoName: string;
+    ratuBokoMeta: string;
+    banyuniboName: string;
+    banyuniboMeta: string;
+  };
   footer: {
     attributionTitle: string;
     attributionMain: string;
