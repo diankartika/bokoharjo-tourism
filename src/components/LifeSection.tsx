@@ -25,12 +25,12 @@ export default function LifeSection({ t }: Props) {
 
         <div className="lg:col-span-6 grid grid-cols-2 gap-4">
           <div className="relative rounded-2xl overflow-hidden h-64 border border-stone-200 dark:border-stone-800 shadow-sm">
-            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop" alt="Rice Paddies" className="w-full h-full object-cover" />
-            <PhotoCredit credit="Foto: Unsplash (ganti dengan sumber asli)" />
+            <img src="/images/sections/life-1.jpg" className="w-full h-full object-cover" />
+            <PhotoCredit credit="Dokumentasi Tim KKN-PPM UGM 2026" />
           </div>
           <div className="relative rounded-2xl overflow-hidden h-64 border border-stone-200 dark:border-stone-800 shadow-sm mt-8">
-            <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?q=80&w=800&auto=format&fit=crop" alt="Village Craft" className="w-full h-full object-cover" />
-            <PhotoCredit credit="Foto: Unsplash (ganti dengan sumber asli)" />
+            <img src="/images/sections/life-2.jpg" className="w-full h-full object-cover" />
+            <PhotoCredit credit="Dokumentasi Tim KKN-PPM UGM 2026" />
           </div>
         </div>
 

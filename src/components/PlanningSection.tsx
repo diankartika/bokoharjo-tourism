@@ -1,5 +1,6 @@
 import { Sun, Navigation, Clock, ShieldAlert, Download } from 'lucide-react';
 import { GUIDEBOOKS } from '../data/guidebooks';
+import PlanningCard from './PlanningCard';
 import type { Locale } from '../types';
 
 interface Props {
@@ -43,55 +44,35 @@ export default function PlanningSection({ t }: Props) {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
 
-          <div className="bg-white dark:bg-[#1C1A18] p-8 rounded-3xl border border-stone-200 dark:border-stone-800 shadow-xs space-y-4">
-            <div className="w-10 h-10 rounded-full bg-amber-100 dark:bg-amber-950/60 text-[#C2593F] dark:text-amber-300 flex items-center justify-center">
-              <Sun className="w-5 h-5" />
-            </div>
-            <h3 className="font-serif-heritage text-xl font-bold text-[#1B1B1B] dark:text-stone-100">{t.planning.prepTitle}</h3>
-            <ul className="space-y-2 text-xs text-stone-600 dark:text-stone-300 leading-relaxed font-light">
+          <PlanningCard number="01" icon={Sun} iconBg="bg-amber-100 dark:bg-amber-950/60" iconColor="text-[#C2593F] dark:text-amber-300" accentColor="#C2593F" title={t.planning.prepTitle}>
+            <ul className="space-y-2">
               {t.planning.prepItems.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-2">
-                  <span className="text-[#C2593F] dark:text-amber-400 font-bold">•</span>
+                  <span className="text-amber-400 font-bold">•</span>
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
-          </div>
+          </PlanningCard>
 
-          <div className="bg-white dark:bg-[#1C1A18] p-8 rounded-3xl border border-stone-200 dark:border-stone-800 shadow-xs space-y-4">
-            <div className="w-10 h-10 rounded-full bg-emerald-100 dark:bg-emerald-950/60 text-[#1E3A2B] dark:text-emerald-300 flex items-center justify-center">
-              <Navigation className="w-5 h-5" />
-            </div>
-            <h3 className="font-serif-heritage text-xl font-bold text-[#1B1B1B] dark:text-stone-100">{t.planning.routeTitle}</h3>
-            <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed font-light">
-              {t.planning.routeDesc}
-            </p>
-          </div>
+          <PlanningCard number="02" icon={Navigation} iconBg="bg-emerald-100 dark:bg-emerald-950/60" iconColor="text-[#1E3A2B] dark:text-emerald-300" accentColor="#1E3A2B" title={t.planning.routeTitle}>
+            <p>{t.planning.routeDesc}</p>
+          </PlanningCard>
 
-          <div className="bg-white dark:bg-[#1C1A18] p-8 rounded-3xl border border-stone-200 dark:border-stone-800 shadow-xs space-y-4">
-            <div className="w-10 h-10 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 flex items-center justify-center">
-              <Clock className="w-5 h-5" />
-            </div>
-            <h3 className="font-serif-heritage text-xl font-bold text-[#1B1B1B] dark:text-stone-100">{t.planning.timeTitle}</h3>
-            <ul className="space-y-2 text-xs text-stone-600 dark:text-stone-300 leading-relaxed font-light">
+          <PlanningCard number="03" icon={Clock} iconBg="bg-amber-100 dark:bg-amber-950/60" iconColor="text-amber-800 dark:text-amber-300" accentColor="#B8860B" title={t.planning.timeTitle}>
+            <ul className="space-y-2">
               {t.planning.timeItems.map((item, idx) => (
                 <li key={idx} className="flex items-start gap-2">
-                  <span className="text-amber-700 dark:text-amber-400 font-bold">•</span>
+                  <span className="text-amber-400 font-bold">•</span>
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
-          </div>
+          </PlanningCard>
 
-          <div className="bg-white dark:bg-[#1C1A18] p-8 rounded-3xl border border-stone-200 dark:border-stone-800 shadow-xs space-y-4">
-            <div className="w-10 h-10 rounded-full bg-stone-100 dark:bg-stone-800 text-stone-800 dark:text-stone-200 flex items-center justify-center">
-              <ShieldAlert className="w-5 h-5" />
-            </div>
-            <h3 className="font-serif-heritage text-xl font-bold text-[#1B1B1B] dark:text-stone-100">{t.planning.ticketTitle}</h3>
-            <p className="text-xs text-stone-600 dark:text-stone-300 leading-relaxed font-light">
-              {t.planning.ticketDesc}
-            </p>
-          </div>
+          <PlanningCard number="04" icon={ShieldAlert} iconBg="bg-stone-100 dark:bg-stone-800" iconColor="text-stone-800 dark:text-stone-200" accentColor="#57534e" title={t.planning.ticketTitle}>
+            <p>{t.planning.ticketDesc}</p>
+          </PlanningCard>
 
         </div>
 

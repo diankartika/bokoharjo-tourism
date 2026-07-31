@@ -68,6 +68,37 @@ export default function GlobalStyles() {
       .animate-batik {
         animation: batikDrift 14s linear infinite;
       }
+
+      /* 3D flip cards for the Visitor Guide section — front shows an
+         icon like a passport stamp, back reveals the full tip. */
+      .flip-card { perspective: 1400px; }
+      .flip-card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transition: transform 700ms cubic-bezier(0.45, 0.2, 0.2, 1);
+        transform-style: preserve-3d;
+      }
+      .flip-card.is-flipped .flip-card-inner {
+        transform: rotateY(180deg);
+      }
+      .flip-card-face {
+        position: absolute;
+        inset: 0;
+        backface-visibility: hidden;
+        -webkit-backface-visibility: hidden;
+      }
+      .flip-card-back {
+        transform: rotateY(180deg);
+      }
+      @keyframes stampPop {
+        0% { transform: scale(0.6) rotate(-8deg); opacity: 0; }
+        60% { transform: scale(1.08) rotate(3deg); opacity: 1; }
+        100% { transform: scale(1) rotate(-6deg); opacity: 1; }
+      }
+      .flip-card.is-flipped .stamp-badge {
+        animation: stampPop 500ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+      }
     `}</style>
   );
 }
