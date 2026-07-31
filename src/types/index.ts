@@ -99,10 +99,42 @@ export interface Locale {
     tag: string;
     title: string;
     subtitle: string;
-    legendTitle: string;
-    legendTemples: string;
-    legendVillage: string;
-    legendRiver: string;
+    desc: string;
+    controls: {
+      allSites: string;
+      layers: string;
+      resetView: string;
+      locate: string;
+      satellite: string;
+      vector: string;
+    };
+    layersModal: {
+      title: string;
+      sites: string;
+      boundary: string;
+      river: string;
+      roads: string;
+      terrain: string;
+    };
+    opakTooltip: string;
+    galleryProvider: {
+      officialGoogle: string;
+      curatedArchive: string;
+      noPhotos: string;
+      apiKeyInput: string;
+    };
+    panel: {
+      history: string;
+      architecture: string;
+      significance: string;
+      didYouKnow: string;
+      timeline: string;
+      visitInfo: string;
+      openingHours: string;
+      flyToSite: string;
+      closePanel: string;
+      officialSite: string;
+    };
   };
   gallery: {
     tag: string;
@@ -163,6 +195,16 @@ export interface MultiLangText {
   ja: string;
 }
 
+export interface TimelineItem {
+  year: string;
+  event: MultiLangText;
+}
+
+export interface VisitInfo {
+  hours: string;
+  tips: MultiLangText;
+}
+
 export interface Temple {
   id: string;
   name: MultiLangText;
@@ -172,10 +214,19 @@ export interface Temple {
   heroImage: string;
   imageCredit: string;
   coord: { top: string; left: string };
+  lat: number;
+  lng: number;
+  elevation: string;
+  googlePlaceId?: string;
+  unescoStatus: string;
+  officialUrl: string;
   shortDesc: MultiLangText;
   history: MultiLangText;
   architecture: MultiLangText;
   culturalSignificance: MultiLangText;
+  didYouKnow: MultiLangText;
+  timeline: TimelineItem[];
+  visitInfo: VisitInfo;
   facts: string[];
 }
 

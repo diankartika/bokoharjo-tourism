@@ -100,10 +100,42 @@ export const LOCALES: LocaleMap = {
       tag: 'KARTOGRAFI DESA',
       title: 'Peta Cagar Budaya Bokoharjo',
       subtitle: 'Navigasi situs candi utama, lanskap persawahan, dan aliran Sungai Opak.',
-      legendTitle: 'Keterangan Penanda',
-      legendTemples: 'Tiga Candi Utama Bokoharjo',
-      legendVillage: 'Kawasan Pemukiman & Budaya',
-      legendRiver: 'Sungai Opak & Saluran Irigasi Kuno'
+      desc: 'Eksplorasi lanskap budaya, batas administrasi kalurahan, aliran Kali Opak, dan tiga candi utama secara interaktif.',
+      controls: {
+        allSites: 'Seluruh Cagar Budaya',
+        layers: 'Lapisan Peta',
+        resetView: 'Reset Tampilan',
+        locate: 'Pusat Bokoharjo',
+        satellite: 'Satelit',
+        vector: 'Vektor'
+      },
+      layersModal: {
+        title: 'Kontrol Lapisan Peta',
+        sites: 'Situs Cagar Budaya (3 Candi)',
+        boundary: 'Batas Kalurahan Bokoharjo',
+        river: 'Aliran Kali Opak',
+        roads: 'Jalan Utama Desa',
+        terrain: 'Satelit / Medan Terrain'
+      },
+      opakTooltip: 'Kali Opak merupakan salah satu elemen geografis penting yang membentuk lanskap budaya dan perkembangan permukiman di Bokoharjo sejak masa Mataram Kuno.',
+      galleryProvider: {
+        officialGoogle: 'Foto Resmi Google Places API',
+        curatedArchive: 'Dokumentasi Cagar Budaya Terverifikasi',
+        noPhotos: 'Foto tidak tersedia saat ini',
+        apiKeyInput: 'Masukkan Google Maps API Key untuk foto live (opsional)'
+      },
+      panel: {
+        history: 'Sejarah & Asal Usul',
+        architecture: 'Keunikan Arsitektur',
+        significance: 'Signifikansi Budaya',
+        didYouKnow: 'Tahukah Anda?',
+        timeline: 'Lini Masa Penting',
+        visitInfo: 'Informasi Kunjungan',
+        openingHours: 'Jam Operasional',
+        flyToSite: 'Arahkan Kamera',
+        closePanel: 'Tutup Panel',
+        officialSite: 'Situs Web Resmi'
+      }
     },
     gallery: {
       tag: 'ARSIP VISUAL',
@@ -255,10 +287,42 @@ export const LOCALES: LocaleMap = {
       tag: 'VILLAGE CARTOGRAPHY',
       title: 'Bokoharjo Heritage Map',
       subtitle: 'Navigating the three principal temples, rice paddies, and the Opak River.',
-      legendTitle: 'Map Legend',
-      legendTemples: 'The Three Principal Temples',
-      legendVillage: 'Village Residential & Cultural Zone',
-      legendRiver: 'Opak River & Ancient Irrigation'
+      desc: 'Interactively explore the cultural landscape, village boundary, Opak River flow, and three principal temples.',
+      controls: {
+        allSites: 'All Heritage Sites',
+        layers: 'Map Layers',
+        resetView: 'Reset View',
+        locate: 'Center Bokoharjo',
+        satellite: 'Satellite',
+        vector: 'Vector'
+      },
+      layersModal: {
+        title: 'Map Layer Controls',
+        sites: 'Heritage Sites (3 Temples)',
+        boundary: 'Bokoharjo Village Boundary',
+        river: 'Opak River Flow',
+        roads: 'Main Village Roads',
+        terrain: 'Satellite / Terrain Base'
+      },
+      opakTooltip: 'The Opak River is a fundamental geographical feature shaping the cultural landscape and settlement of Bokoharjo since the Ancient Mataram Kingdom.',
+      galleryProvider: {
+        officialGoogle: 'Official Google Places API Photos',
+        curatedArchive: 'Verified Cultural Heritage Documentation',
+        noPhotos: 'No photographs available',
+        apiKeyInput: 'Enter a Google Maps API key for live photos (optional)'
+      },
+      panel: {
+        history: 'History & Origin',
+        architecture: 'Architectural Features',
+        significance: 'Cultural Significance',
+        didYouKnow: 'Did You Know?',
+        timeline: 'Historical Timeline',
+        visitInfo: 'Visiting Information',
+        openingHours: 'Opening Hours',
+        flyToSite: 'Center Camera',
+        closePanel: 'Close Panel',
+        officialSite: 'Official Website'
+      }
     },
     gallery: {
       tag: 'VISUAL ARCHIVE',
@@ -410,10 +474,42 @@ export const LOCALES: LocaleMap = {
       tag: '村の地理地図',
       title: 'ボコハルジョ文化遺産マップ',
       subtitle: '三大寺院、水田地帯、オパック川の位置関係を表示。',
-      legendTitle: '凡例',
-      legendTemples: 'ボコハルジョの三大寺院',
-      legendVillage: '集落・文化ゾーン',
-      legendRiver: 'オパック川・古代用水路'
+      desc: 'ボコハルジョ村の文化景観、境界線、オパック川の流れ、三大寺院の位置関係をインタラクティブに探訪。',
+      controls: {
+        allSites: 'すべての文化遺産',
+        layers: 'マップレイヤー',
+        resetView: '表示リセット',
+        locate: '中心位置',
+        satellite: '衛星写真',
+        vector: 'ベクター'
+      },
+      layersModal: {
+        title: 'レイヤー設定',
+        sites: '文化遺産（三大寺院）',
+        boundary: 'ボコハルジョ村境界線',
+        river: 'オパック川の流れ',
+        roads: '主要道路',
+        terrain: '衛星画像・地形'
+      },
+      opakTooltip: 'オパック川は、古マタラム王国時代からボコハルジョ村の文化景観と集落の発展を育んできた重要な地理的要素です。',
+      galleryProvider: {
+        officialGoogle: 'Google Places API 公式写真',
+        curatedArchive: '検証済み文化遺産の記録写真',
+        noPhotos: '写真はありません',
+        apiKeyInput: 'ライブ写真用のGoogle Maps APIキー（任意）'
+      },
+      panel: {
+        history: '歴史と由来',
+        architecture: '建築の特徴',
+        significance: '文化的意義',
+        didYouKnow: 'ご存知ですか？',
+        timeline: '歴史年表',
+        visitInfo: '参観情報',
+        openingHours: '開園時間',
+        flyToSite: 'カメラ移動',
+        closePanel: 'パネルを閉じる',
+        officialSite: '公式サイト'
+      }
     },
     gallery: {
       tag: '写真アーカイブ',

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { LOCALES } from './data/locales';
 import { detectInitialLang, persistLang } from './utils/language';
-import type { LangCode, Temple, MapFilter } from './types';
+import type { LangCode, Temple } from './types';
 
 import { useTheme } from './hooks/useTheme';
 import { useLoadingProgress } from './hooks/useLoadingProgress';
@@ -27,7 +27,7 @@ import Footer from './components/Footer';
 
 export default function App() {
   const [currentLang, setCurrentLang] = useState<LangCode>(detectInitialLang);
-  const { theme, setTheme } = useTheme();
+  const { theme, setTheme, resolvedTheme } = useTheme();
   const { loading, loadingProgress, closing } = useLoadingProgress();
   const { scrolled, mousePos } = useScrollAndMouse();
 
@@ -35,7 +35,6 @@ export default function App() {
   const [lightboxImage, setLightboxImage] = useState<string | null>(null);
   const [lightboxCredit, setLightboxCredit] = useState<string>('');
   const [activeFaq, setActiveFaq] = useState<number | null>(null);
-  const [activeMapFilter, setActiveMapFilter] = useState<MapFilter>('all');
 
   const t = useMemo(() => LOCALES[currentLang] || LOCALES.id, [currentLang]);
 
@@ -66,13 +65,7 @@ export default function App() {
       <LifeSection t={t} />
       <CultureTodaySection t={t} />
       <PlanningSection t={t} />
-      <MapSection
-        t={t}
-        currentLang={currentLang}
-        activeMapFilter={activeMapFilter}
-        setActiveMapFilter={setActiveMapFilter}
-        onSelectTemple={setSelectedTempleModal}
-      />
+      <MapSection t={t} currentLang={currentLang} resolvedTheme={resolvedTheme} />
       <GallerySection t={t} onSelectImage={(url, credit) => { setLightboxImage(url); setLightboxCredit(credit); }} />
       <FAQSection t={t} activeFaq={activeFaq} setActiveFaq={setActiveFaq} />
       <Footer t={t} />
