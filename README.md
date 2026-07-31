@@ -1,1 +1,0 @@
-# bokoharjo-tourism
