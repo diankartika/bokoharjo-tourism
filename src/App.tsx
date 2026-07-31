@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { LOCALES } from './data/locales';
+import { detectInitialLang, persistLang } from './utils/language';
 import type { LangCode, Temple, MapFilter } from './types';
 
 import { useTheme } from './hooks/useTheme';
@@ -25,7 +26,7 @@ import FAQSection from './components/FAQSection';
 import Footer from './components/Footer';
 
 export default function App() {
-  const [currentLang, setCurrentLang] = useState<LangCode>('id');
+  const [currentLang, setCurrentLang] = useState<LangCode>(detectInitialLang);
   const { theme, setTheme } = useTheme();
   const { loading, loadingProgress, closing } = useLoadingProgress();
   const { scrolled, mousePos } = useScrollAndMouse();
@@ -38,7 +39,10 @@ export default function App() {
 
   const t = useMemo(() => LOCALES[currentLang] || LOCALES.id, [currentLang]);
 
-  const switchLanguage = (langCode: LangCode) => setCurrentLang(langCode);
+  const switchLanguage = (langCode: LangCode) => {
+    setCurrentLang(langCode);
+    persistLang(langCode);
+  };
 
   return (
     <div className="min-h-screen bg-[#F7F5F0] dark:bg-[#121110] text-[#1B1B1B] dark:text-stone-200 font-sans-heritage selection:bg-[#1E3A2B] selection:text-amber-100 antialiased overflow-x-hidden relative transition-colors duration-700">
