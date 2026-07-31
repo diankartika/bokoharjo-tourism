@@ -11,12 +11,12 @@ export default function Hero({ t }: Props) {
     <section className="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden bg-stone-900">
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?q=80&w=2000&auto=format&fit=crop"
+          src="/images/gallery/gallery-1.jpg"
           alt="Ratu Boko Sunset"
           className="w-full h-full object-cover scale-105 filter brightness-75 contrast-110 dark:brightness-50 transition-transform duration-1000"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#F7F5F0] dark:from-[#121110] via-black/40 to-black/60" />
-        <PhotoCredit credit="Foto: Unsplash (ganti dengan sumber asli)" className="!bottom-4 !right-auto !left-4" />
+        <PhotoCredit credit="Dokumentasi Tim KKN YO-037" className="!bottom-4 !right-auto !left-4" />
       </div>
 
       <div className="absolute top-24 left-0 pointer-events-none z-10 animate-birds opacity-40">
