@@ -179,7 +179,6 @@ export interface Locale {
     attributionTitle: string;
     attributionMain: string;
     attributionDesc: string;
-    ugmTagline: string;
     quickNav: string;
     contact: string;
     officeAddress: string;

@@ -66,8 +66,7 @@ export default function App() {
       <CultureTodaySection t={t} />
       <PlanningSection t={t} />
       <MapSection t={t} currentLang={currentLang} resolvedTheme={resolvedTheme} />
-      <GallerySection t={t} onSelectImage={(url, credit) => { setLightboxImage(url); setLightboxCredit(credit); }} />
-      <FAQSection t={t} activeFaq={activeFaq} setActiveFaq={setActiveFaq} />
+      <GallerySection t={t} currentLang={currentLang} onSelectImage={(url, credit) => { setLightboxImage(url); setLightboxCredit(credit); }} />      <FAQSection t={t} activeFaq={activeFaq} setActiveFaq={setActiveFaq} />
       <Footer t={t} />
 
       <TempleModal temple={selectedTempleModal} currentLang={currentLang} onClose={() => setSelectedTempleModal(null)} />

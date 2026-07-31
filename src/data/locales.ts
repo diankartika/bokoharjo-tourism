@@ -184,11 +184,10 @@ export const LOCALES: LocaleMap = {
       attributionTitle: 'Didukung & Dikembangkan oleh',
       attributionMain: 'KKN-PPM Universitas Gadjah Mada • Periode 2 Tahun 2026',
       attributionDesc: 'Situs ini dirancang dan dibangun sebagai bagian dari program pengabdian kepada masyarakat untuk mendukung pelestarian, promosi digital, dan dokumentasi warisan budaya Kalurahan Bokoharjo, Kapanewon Prambanan, Kabupaten Sleman, D.I. Yogyakarta.',
-      ugmTagline: 'Mengakar Kuat, Menjulang Tinggi • UGM untuk Indonesia',
       quickNav: 'Navigasi Dokumentasi',
       contact: 'Sekretariat Desa',
       officeAddress: 'Kantor Kalurahan Bokoharjo, Jl. Ratu Boko No.1, Prambanan, Sleman, D.I. Yogyakarta 55571',
-      rights: '© 2026 Pemerintah Kalurahan Bokoharjo & KKN-PPM UGM. Seluruh hak cipta dilindungi.'
+      rights: '© 2026 Pemerintah Kalurahan Bokoharjo & KKN-PPM UGM'
     }
   },
   en: {
@@ -371,11 +370,10 @@ export const LOCALES: LocaleMap = {
       attributionTitle: 'Designed & Developed by',
       attributionMain: 'KKN-PPM Universitas Gadjah Mada • Period 2 • 2026',
       attributionDesc: 'This website was created as part of the community service program to support the preservation, promotion, and digital documentation of Bokoharjo’s cultural heritage.',
-      ugmTagline: 'Locally Rooted, Globally Respected • UGM for Indonesia',
       quickNav: 'Documentation Links',
       contact: 'Village Secretariat',
       officeAddress: 'Bokoharjo Village Office, Jl. Ratu Boko No.1, Prambanan, Sleman, D.I. Yogyakarta 55571',
-      rights: '© 2026 Bokoharjo Village Government & KKN-PPM UGM. All rights reserved.'
+      rights: '© 2026 Bokoharjo Village Government & KKN-PPM UGM'
     }
   },
   ja: {
@@ -558,11 +556,10 @@ export const LOCALES: LocaleMap = {
       attributionTitle: '企画・制作・開発',
       attributionMain: 'ガジャ・マダ大学（UGM）地域奉仕活動 KKN-PPM 2026年第2期',
       attributionDesc: '本デジタルミュージアムは、ボコハルジョ村の文化遺産の保存・デジタル記録・広報を支援するため、UGMの社会貢献プログラム（KKN-PPM）の一環として制作されました。',
-      ugmTagline: '地域に根ざし、世界に貢献する • UGM for Indonesia',
       quickNav: 'クイックリンク',
       contact: '村役場窓口',
       officeAddress: 'ボコハルジョ村役場, Jl. Ratu Boko No.1, Prambanan, Sleman, Yogyakarta 55571',
-      rights: '© 2026 ボコハルジョ村役場 & ガジャ・マダ大学 KKN-PPM. All rights reserved.'
+      rights: '© 2026 ボコハルジョ村役場 & ガジャ・マダ大学 KKN-PPM'
     }
   }
 };

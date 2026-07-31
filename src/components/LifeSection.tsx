@@ -25,7 +25,7 @@ export default function LifeSection({ t }: Props) {
 
         <div className="lg:col-span-6 grid grid-cols-2 gap-4">
           <div className="relative rounded-2xl overflow-hidden h-64 border border-stone-200 dark:border-stone-800 shadow-sm">
-            <img src="/images/sections/life-1.jpg" className="w-full h-full object-cover" />
+            <img src="/images/sections/life-3.jpg" className="w-full h-full object-cover" />
             <PhotoCredit credit="Dokumentasi Tim KKN-PPM UGM 2026" />
           </div>
           <div className="relative rounded-2xl overflow-hidden h-64 border border-stone-200 dark:border-stone-800 shadow-sm mt-8">

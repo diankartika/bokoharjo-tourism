@@ -1,19 +1,73 @@
+import type { MultiLangText } from '../types';
+
 export interface GalleryImage {
   url: string;
-  cap: string;
-  loc: string;
+  cap: MultiLangText;
+  loc: MultiLangText;
   credit: string;
 }
 
-// NOTE: these are Unsplash stock placeholders, not actual photos of
-// Bokoharjo. Swap the `url` for your own photography, and update
-// `credit` to say who took it / where it's from (e.g. "Foto: Dian S."
-// or "Sumber: Dokumentasi KKN-PPM UGM 2026").
+// Photos live in public/images/gallery/ — numbered gallery-2.jpg through
+// gallery-7.jpg (there's no gallery-1.jpg; numbering just starts at 2).
 export const GALLERY_IMAGES: GalleryImage[] = [
-  { url: 'https://images.unsplash.com/photo-1609137144813-7d9921338f24?q=80&w=1000&auto=format&fit=crop', cap: 'Ratu Boko Gateway at Sunset', loc: 'Dusun Boko', credit: 'Foto: Unsplash (ganti dengan sumber asli)' },
-  { url: 'https://images.unsplash.com/photo-1584810359583-96fc3448beaa?q=80&w=1000&auto=format&fit=crop', cap: 'Prambanan Spire View', loc: 'Kalurahan Bokoharjo', credit: 'Foto: Unsplash (ganti dengan sumber asli)' },
-  { url: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?q=80&w=1000&auto=format&fit=crop', cap: 'Candi Banyunibo Stupa Detail', loc: 'Dusun Cepit', credit: 'Foto: Unsplash (ganti dengan sumber asli)' },
-  { url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1000&auto=format&fit=crop', cap: 'Opak River Valley Mist', loc: 'Bokoharjo Agrarian Zone', credit: 'Foto: Unsplash (ganti dengan sumber asli)' },
-  { url: 'https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?q=80&w=1000&auto=format&fit=crop', cap: 'Traditional Canting Wax Process', loc: 'Kampung Budaya', credit: 'Foto: Unsplash (ganti dengan sumber asli)' },
-  { url: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1000&auto=format&fit=crop', cap: 'Gamelan Performance at Pendopo', loc: 'Kalurahan Office', credit: 'Foto: Unsplash (ganti dengan sumber asli)' },
+  {
+    url: '/images/gallery/gallery-2.jpg',
+    cap: {
+      id: 'Wisatawan Bermain Egrang di Ratu Boko',
+      en: 'Tourists Playing Egrang (Bamboo Stilts)',
+      ja: '観光客がラートゥ・ボコで竹馬（エグラン）を楽しむ様子'
+    },
+    loc: { id: 'Kompleks Ratu Boko', en: 'Ratu Boko Complex', ja: 'ラートゥ・ボコ遺跡群' },
+    credit: 'Dokumentasi Tim KKN-PPM UGM 2026'
+  },
+  {
+    url: '/images/gallery/gallery-3.jpg',
+    cap: {
+      id: 'Kwetiau Jawa, Favorit Warga Bokoharjo',
+      en: 'Kwetiau Jawa, a Local Favorite',
+      ja: 'ボコハルジョで人気のクウェティアウ・ジャワ（ジャワ風焼きビーフン）'
+    },
+    loc: { id: 'Kuliner Bokoharjo', en: 'Bokoharjo Culinary', ja: 'ボコハルジョのグルメ' },
+    credit: 'Dokumentasi Tim KKN-PPM UGM 2026'
+  },
+  {
+    url: '/images/gallery/gallery-4.jpg',
+    cap: {
+      id: 'Pedati (Gerobak Sapi) Berkeliling Desa',
+      en: 'Pedati (Ox Cart) Touring the Village',
+      ja: '村を巡る牛車（プダティ）'
+    },
+    loc: { id: 'Jalan Desa Bokoharjo', en: 'Bokoharjo Village Roads', ja: 'ボコハルジョ村道' },
+    credit: 'Dokumentasi Tim KKN-PPM UGM 2026'
+  },
+  {
+    url: '/images/gallery/gallery-5.jpg',
+    cap: {
+      id: 'Lontong Tahu Telur, Khas Bokoharjo',
+      en: 'Lontong Tahu Telur, a Bokoharjo Specialty',
+      ja: 'ボコハルジョ名物のロントン・タフ・トゥロール（米ケーキと豆腐卵料理）'
+    },
+    loc: { id: 'Kuliner Bokoharjo', en: 'Bokoharjo Culinary', ja: 'ボコハルジョのグルメ' },
+    credit: 'Dokumentasi Tim KKN-PPM UGM 2026'
+  },
+  {
+    url: '/images/gallery/gallery-6.jpg',
+    cap: {
+      id: 'Salah Satu Candi di Kompleks Prambanan',
+      en: 'One of the Temples in Prambanan Complex',
+      ja: 'プランバナン寺院群の一角'
+    },
+    loc: { id: 'Kompleks Candi Prambanan', en: 'Candi Prambanan Complex', ja: 'プランバナン寺院群' },
+    credit: 'Dokumentasi Tim KKN-PPM UGM 2026'
+  },
+  {
+    url: '/images/gallery/gallery-7.jpg',
+    cap: {
+      id: 'Matahari Terbit di Kompleks Candi Prambanan',
+      en: 'Sunrise over Prambanan Temple Complex',
+      ja: 'プランバナン寺院群の日の出'
+    },
+    loc: { id: 'Kompleks Candi Prambanan', en: 'Candi Prambanan Complex', ja: 'プランバナン寺院群' },
+    credit: 'Dokumentasi Tim KKN-PPM UGM 2026'
+  }
 ];
