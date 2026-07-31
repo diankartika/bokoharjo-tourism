@@ -1,5 +1,6 @@
 import { Sun, Moon, Laptop } from 'lucide-react';
 import GuidebookMenu from './GuidebookMenu';
+import LanguageMenu from './LanguageMenu';
 import type { Locale, LangCode, ThemeMode } from '../types';
 
 interface Props {
@@ -7,6 +8,7 @@ interface Props {
   scrolled: boolean;
   theme: ThemeMode;
   setTheme: (m: ThemeMode) => void;
+  resolvedTheme: 'light' | 'dark';
   currentLang: LangCode;
   switchLanguage: (lang: LangCode) => void;
 }
@@ -25,7 +27,7 @@ const LANG_OPTIONS: { code: LangCode; label: string; flag: string }[] = [
   { code: 'ja', label: '日本語', flag: '🇯🇵' },
 ];
 
-export default function Header({ t, scrolled, theme, setTheme, currentLang, switchLanguage }: Props) {
+export default function Header({ t, scrolled, theme, setTheme, resolvedTheme, currentLang, switchLanguage }: Props) {
   return (
     <header className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 ${
       scrolled ? 'py-3 bg-[#F7F5F0]/90 dark:bg-[#121110]/90 backdrop-blur-md shadow-sm border-b border-stone-300/60 dark:border-stone-800' : 'py-6 bg-transparent'
@@ -45,7 +47,7 @@ export default function Header({ t, scrolled, theme, setTheme, currentLang, swit
             }`}>
               BOKOHARJO
             </span>
-            <span className={`text-[10px] tracking-widest uppercase font-semibold transition-colors ${
+            <span className={`text-[7px] sm:text-[10px] tracking-tight sm:tracking-widest uppercase font-semibold transition-colors whitespace-nowrap ${
               scrolled ? 'text-stone-500 dark:text-stone-400' : 'text-stone-300 md:text-stone-200'
             }`}>
               Prambanan • Digital Repository
@@ -66,7 +68,7 @@ export default function Header({ t, scrolled, theme, setTheme, currentLang, swit
         </nav>
 
         <div className="flex items-center gap-2.5">
-          <div className="bg-white/80 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 rounded-full p-1 flex items-center gap-0.5 shadow-xs">
+          <div className="hidden sm:flex bg-white/80 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 rounded-full p-1 items-center gap-0.5 shadow-xs">
             {THEME_OPTIONS.map((item) => {
               const IconComponent = item.icon;
               const isActive = theme === item.mode;
@@ -87,7 +89,15 @@ export default function Header({ t, scrolled, theme, setTheme, currentLang, swit
             })}
           </div>
 
-          <div className="bg-white/80 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 rounded-full p-1 flex items-center gap-1 shadow-xs">
+          <button
+            onClick={() => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')}
+            title={resolvedTheme === 'dark' ? 'Light mode' : 'Dark mode'}
+            className="sm:hidden p-2.5 rounded-full bg-white/80 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 text-stone-700 dark:text-stone-200 shadow-xs"
+          >
+            {resolvedTheme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+          </button>
+
+          <div className="hidden sm:flex bg-white/80 dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 rounded-full p-1 items-center gap-1 shadow-xs">
             {LANG_OPTIONS.map((lang) => (
               <button
                 key={lang.code}
@@ -103,6 +113,8 @@ export default function Header({ t, scrolled, theme, setTheme, currentLang, swit
               </button>
             ))}
           </div>
+
+          <LanguageMenu currentLang={currentLang} switchLanguage={switchLanguage} className="sm:hidden" />
 
           <GuidebookMenu t={t} />
         </div>

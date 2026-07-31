@@ -70,6 +70,7 @@ export default function MapSection({ t, currentLang, resolvedTheme }: Props) {
         center: VILLAGE_CENTER,
         zoom: 14,
         zoomControl: false,
+        scrollWheelZoom: false,
       });
       L.control.zoom({ position: 'bottomleft' }).addTo(map);
       mapInstanceRef.current = map;

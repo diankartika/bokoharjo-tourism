@@ -48,7 +48,6 @@ export interface Locale {
     subtitle: string;
     btnExplore: string;
     btnVisit: string;
-    watermark: string;
   };
   kingdom: {
     tag: string;

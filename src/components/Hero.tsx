@@ -16,7 +16,6 @@ export default function Hero({ t }: Props) {
           className="w-full h-full object-cover scale-105 filter brightness-75 contrast-110 dark:brightness-50 transition-transform duration-1000"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#F7F5F0] dark:from-[#121110] via-black/40 to-black/60" />
-        <PhotoCredit credit="Dokumentasi Tim KKN YO-037" className="!bottom-4 !right-auto !left-4" />
       </div>
 
       <div className="absolute top-24 left-0 pointer-events-none z-10 animate-birds opacity-40">
@@ -32,7 +31,7 @@ export default function Hero({ t }: Props) {
       </div>
 
       <div className="relative z-20 max-w-5xl mx-auto px-6 text-center text-white space-y-6 pt-16">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 dark:bg-stone-900/60 backdrop-blur-md border border-white/20 text-amber-200 text-xs font-semibold uppercase tracking-widest animate-float">
+        <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-4 sm:py-1.5 rounded-full bg-white/10 dark:bg-stone-900/60 backdrop-blur-md border border-white/20 text-amber-200 text-[9px] sm:text-xs font-semibold uppercase tracking-wide sm:tracking-widest animate-float whitespace-nowrap">
           <Sparkles className="w-3.5 h-3.5 text-amber-300" />
           <span>{t.hero.tag}</span>
         </div>
@@ -63,10 +62,6 @@ export default function Hero({ t }: Props) {
             {t.hero.btnVisit}
           </a>
         </div>
-      </div>
-
-      <div className="absolute bottom-6 right-6 z-20 text-[10px] text-stone-300/80 font-mono tracking-widest uppercase bg-black/40 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/10">
-        {t.hero.watermark}
       </div>
     </section>
   );

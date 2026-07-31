@@ -14,7 +14,7 @@ export const LOCALES: LocaleMap = {
       temples: 'Tiga Candi Utama',
       life: 'Kehidupan Desa',
       culture: 'Budaya Hari Ini',
-      visit: 'Panduan Peziarah',
+      visit: 'Panduan Pengunjung',
       map: 'Peta Warisan',
       gallery: 'Galeri'
     },
@@ -30,7 +30,6 @@ export const LOCALES: LocaleMap = {
       subtitle: 'Sebuah ruang eksibisi digital yang merawat ingatan lanskap budaya Mataram Kuno, takdir tiga candi megah, serta peradaban manusia yang hidup berkelanjutan.',
       btnExplore: 'Jelajahi Warisan',
       btnVisit: 'Panduan Kunjungan',
-      watermark: 'Designed by KKN-PPM UGM Period 2 • 2026'
     },
     kingdom: {
       tag: 'PERADABAN LEMBAH OPAK',
@@ -144,7 +143,7 @@ export const LOCALES: LocaleMap = {
     },
     faq: {
       tag: 'ETIKA & PERTANYAAN',
-      title: 'Tata Krama & Pertanyaan Peziarah',
+      title: 'Tata Krama & Pertanyaan Pengunjung',
       items: [
         { q: 'Apakah ketiga candi berada dalam satu kawasan yang sama?', a: 'Ketiga candi berada di dalam wilayah Kalurahan Bokoharjo, namun memiliki karakter geografis berbeda: Ratu Boko di atas bukit, Prambanan di dataran utara, dan Banyunibo di lembah selatan.' },
         { q: 'Bagaimana etika yang benar saat menyentuh batu candi kuno?', a: 'Pengunjung diimbau tidak menyentuh relief yang rawan aus, tidak memanjat struktur batu tanpa tangga resmi, dan menjaga ketenangan.' },
@@ -216,7 +215,6 @@ export const LOCALES: LocaleMap = {
       subtitle: 'A digital museum repository preserving the historical memory of the Ancient Mataram Kingdom, the destiny of three monumental temples, and living human traditions.',
       btnExplore: 'Explore Heritage',
       btnVisit: 'Visit Information',
-      watermark: 'Designed by KKN-PPM UGM Period 2 • 2026'
     },
     kingdom: {
       tag: 'OPAK VALLEY CIVILIZATION',
@@ -402,7 +400,6 @@ export const LOCALES: LocaleMap = {
       subtitle: '古マタラム王国の歴史的記憶、三大寺院遺跡の運命、そして受け継がれる人々の営みを記録したデジタルミュージアム。',
       btnExplore: '遺産を探訪する',
       btnVisit: '参観案内を見る',
-      watermark: 'Designed by KKN-PPM UGM Period 2 • 2026'
     },
     kingdom: {
       tag: 'オパック川流域の文明',
