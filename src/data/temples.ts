@@ -8,8 +8,8 @@ export const THREE_TEMPLES: Temple[] = [
     period: 'Abad ke-9 Masehi (~850 M)',
     dynasty: 'Wangsa Sanjaya (Rakai Pikatan)',
     type: 'Kompleks Candi Hindu Siwa Terbesar',
-    heroImage: 'https://images.unsplash.com/photo-1584810359583-96fc3448beaa?q=80&w=1600&auto=format&fit=crop',
-    imageCredit: 'Foto: Unsplash (ganti dengan sumber asli)',
+    heroImage: '/images/temples/prambanan.jpg',
+    imageCredit: 'Foto: Dokumentasi Pribadi',
     coord: { top: '22%', left: '32%' },
     shortDesc: {
       id: 'Mahakarya arsitektur batu bertaraf dunia dengan menara Siwa setinggi 47 meter yang menjulang di utara Kalurahan Bokoharjo.',
@@ -43,8 +43,8 @@ export const THREE_TEMPLES: Temple[] = [
     period: 'Abad ke-8 Masehi (~778 M)',
     dynasty: 'Wangsa Syailendra & Sanjaya',
     type: 'Kompleks Keraton & Vihara Perbukitan',
-    heroImage: 'https://images.unsplash.com/photo-1609137144813-7d9921338f24?q=80&w=1600&auto=format&fit=crop',
-    imageCredit: 'Foto: Unsplash (ganti dengan sumber asli)',
+    heroImage: '/images/temples/ratu-boko.jpg',
+    imageCredit: 'Foto: Dokumentasi Pribadi',
     coord: { top: '48%', left: '54%' },
     shortDesc: {
       id: 'Kompleks istana bertingkat di atas Bukit Boko dengan gerbang batu paduraksa, benteng parit, dan pemandian suci.',
@@ -78,8 +78,8 @@ export const THREE_TEMPLES: Temple[] = [
     period: 'Abad ke-9 Masehi',
     dynasty: 'Wangsa Syailendra',
     type: 'Candi Buddha Lembah Agraris',
-    heroImage: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?q=80&w=1600&auto=format&fit=crop',
-    imageCredit: 'Foto: Unsplash (ganti dengan sumber asli)',
+    heroImage: '/images/temples/banyunibo.jpg',
+    imageCredit: 'Foto: Dokumentasi Pribadi',
     coord: { top: '72%', left: '68%' },
     shortDesc: {
       id: 'Candi Buddha tunggal tersembunyi di tengah persawahan Bokoharjo, terkenal dengan kehalusan relief Dewi Hariti.',
