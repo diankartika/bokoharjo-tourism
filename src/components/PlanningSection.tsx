@@ -1,4 +1,4 @@
-import { Sun, Navigation, Clock, ShieldAlert, Download } from 'lucide-react';
+import { Sun, Navigation, Clock, ShieldAlert, ExternalLink } from 'lucide-react';
 import { GUIDEBOOKS } from '../data/guidebooks';
 import PlanningCard from './PlanningCard';
 import type { Locale } from '../types';
@@ -31,11 +31,12 @@ export default function PlanningSection({ t }: Props) {
               <a
                 key={gb.lang}
                 href={gb.href}
-                download
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center justify-between gap-2 px-4 py-3 rounded-2xl bg-[#EFECE6] dark:bg-[#22201D] border border-stone-200 dark:border-stone-800 text-xs font-bold text-stone-700 dark:text-stone-200 hover:bg-[#1E3A2B] hover:text-amber-100 dark:hover:bg-amber-400 dark:hover:text-stone-950 transition-colors"
               >
                 <span>{gb.label}</span>
-                <Download className="w-4 h-4" />
+                <ExternalLink className="w-4 h-4" />
               </a>
             ))}
           </div>

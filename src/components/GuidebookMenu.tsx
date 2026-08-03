@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
-import { BookOpen, Download } from 'lucide-react';
+import { BookOpen, ExternalLink } from 'lucide-react';
 import { GUIDEBOOKS } from '../data/guidebooks';
 import type { Locale } from '../types';
 
@@ -39,11 +39,12 @@ export default function GuidebookMenu({ t }: Props) {
               <a
                 key={gb.lang}
                 href={gb.href}
-                download
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs font-semibold text-stone-700 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors"
               >
                 <span>{gb.label}</span>
-                <Download className="w-3.5 h-3.5 text-[#C2593F] dark:text-amber-400" />
+                <ExternalLink className="w-3.5 h-3.5 text-[#C2593F] dark:text-amber-400" />
               </a>
             ))}
           </div>
